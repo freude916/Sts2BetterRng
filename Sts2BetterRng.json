@@ -1,0 +1,11 @@
+{
+  "id": "Better Rng",
+  "name": "Better Rng",
+  "author": "freude916",
+  "description": "This mod breaks the relationship between the rng queues.",
+  "version": "v0.0.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": true
+}
